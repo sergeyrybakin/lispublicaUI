@@ -1,6 +1,7 @@
 # lispublicaUI
 
 Blackbox UI autotests for [lispublica.ru](https://lispublica.ru)
+Test stand is [https://runeheim.ru](https://runeheim.ru)
 
 Based on **QA.GURU** generator [start.qa.guru](https://start.qa.guru)
 
@@ -8,10 +9,10 @@ Create environment variables USERNAME and PASSWORD **before first run**.
 
 See lispublicaUI/src/test/resources/config/credentials.properties
 
-### Still unverified:
+# Still unverified:
 
-* The expected messages have not been checked against the live site.
-* A run needs the same things as before:
+1. The expected messages have not been checked against the live site.
+2. A run needs the same things as before:
 - your approval for https://runeheim.ru/ and the Selenoid farm,
 - a real account in the USERNAME and PASSWORD environment variables, and farm access.
   
