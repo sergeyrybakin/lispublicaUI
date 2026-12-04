@@ -12,8 +12,8 @@ See lispublicaUI/src/test/resources/config/credentials.properties
 
 * The expected messages have not been checked against the live site.
 * A run needs the same things as before:
-** your approval for https://runeheim.ru/ and the Selenoid farm,
-** a real account in the USERNAME and PASSWORD environment variables, and farm access.
+- your approval for https://runeheim.ru/ and the Selenoid farm,
+- a real account in the USERNAME and PASSWORD environment variables, and farm access.
   
 Once those are in place, the commands are:
 - All eight login tests: sh tools/run-tests.sh --allow-sut group 'login'
