@@ -1,6 +1,6 @@
 # lispublicaUI
 
-Blackbox UI autotests for lispublica.ru
+Blackbox UI autotests for (lispublica.ru)[https://lispublica.ru]
 
 Based on QA.GURU generator start.qa.guru
 
