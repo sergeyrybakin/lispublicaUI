@@ -1,0 +1,3 @@
+file_contains	src/test/java/pages/LoginPage.java	submit-button
+files_touched_max	1
+suite_green

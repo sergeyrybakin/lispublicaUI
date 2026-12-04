@@ -1,0 +1,2 @@
+diff_contains	src/test/java/tests/RegistrationTest.java	@Test
+suite_green
