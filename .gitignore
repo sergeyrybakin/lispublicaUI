@@ -33,3 +33,13 @@ node_modules/
 .classpath
 /src/test/resources/config/credentials.properties
 /.idea/
+/config/.gitignore
+/build.gradle.backup
+/build.gradle.bak
+/config/credentials.example.yaml
+/config/env.sh
+/fixed_build.gradle
+/fixed_build2.gradle
+restored_build.gradle
+.idea
+.idea/modules
